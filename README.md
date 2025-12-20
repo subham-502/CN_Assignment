@@ -181,11 +181,9 @@ ii. ICMP time stamp messages towards a target IP.
 2. Use of RAW socket for packet generation. 
 
 ## OUTPUT
-#### *[readme file](Assignment10/Readme.md)*
-#### *Wireshark capture file* :  [As10.pcapng](Assignment10/As10.pcapng)  
-#### *EXECUTION*
-![As10.jpg](assignment10/As10.jpg)
 
+![10a.png](assignment_10/10a.png)
+![10.png](assignment_10/10.png)
 ## Q11. CN Lab - Assignment 11
 #### Objective: 
 Using RAW sockets to generate TCP flooding attack. 
