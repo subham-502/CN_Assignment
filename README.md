@@ -115,9 +115,9 @@ Write UDP client server socket program where client sends one/two number(s) (int
 ## OUTPUT
 
 ##### Server-side
-![As7a.png](assignment_7/As7a.jpg)
+![As7a.png](assignment_7/As7a.png)
 ##### Client-side
-![As7b.png](assignment_7/As7b.jpg)
+![As7b.png](assignment_7/As7b.png)
 
 ## Q8. CN Lab - Assignment 8
 #### Objective:  
