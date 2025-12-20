@@ -65,12 +65,8 @@ Install wireshark in a VM (Virtual Machine) environment. Draw a time diagram to 
 1. Knowledge of packet capturing tools, protocols and headers.
    
 ## OUTPUT 
-#### *[readme file](Assignment4/Readme.md)*
-#### *Wireshark capture file* :  [As4.pcapng](Assignment4/As4.pcapng) 
-#### *HEADER INFO*
-![header_info](Assignment4/image.png)
-#### *EXECUTION*
-![Output Image](Assignment4/image-1.png)
+
+![Output Image](assignment_4/time.png)
 
 ## Q5. CN Lab - Assignment 5
 #### Objective: 
