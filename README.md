@@ -66,7 +66,7 @@ Install wireshark in a VM (Virtual Machine) environment. Draw a time diagram to 
    
 ## OUTPUT 
 
-![Output Image](assignment_4/time.png)
+![Output Image](assignment_4/time.jpeg)
 
 ## Q5. CN Lab - Assignment 5
 #### Objective: 
