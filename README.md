@@ -79,8 +79,7 @@ Learn and use maximum number of packet generation tools.
 1. Knowledge of packet generation and capturing tools.
 
 ## OUTPUT
-#### *[readme file](Assignment5/Readme.md)*
-#### *EXECUTION*
+
 ![As5a.png](assignment_5/As5a.png)
 ![As5b.png](assignment_5/As5b.png)
 
@@ -97,7 +96,7 @@ the Ethernet port.
 1. Knowledge of TCP/IP libraries.
    
 ## OUTPUT
-*
+
 ![As6.png](assignment_6/As6.png)
 
 ## Q7. CN Lab - Assignment 7
