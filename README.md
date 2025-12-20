@@ -12,7 +12,7 @@ Write a program to run TCP client and server socket programs where client first 
 1. Basics of TCP client and server programming.
    
 ## OUTPUT 
-![Output Image](assignment_1/As1.jpg)
+![Output Image](assignment_1/As1.png)
 
 ## Q2. CN Lab – Assignment 2 
 ### Objective:  
